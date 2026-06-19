@@ -340,7 +340,7 @@ hamburger.addEventListener('click', toggleMenu);
  * Executa quando o DOM está completamente carregado
  */
 document.addEventListener('DOMContentLoaded', () => {
-    console.log('Landing Page Marina Silva - Carregada com sucesso!');
+    console.log('Landing Page Agnaldo Korb - Carregada com sucesso!');
     console.log('Programa SCTEC - SENAI/SC LAB365');
     console.log('Desenvolvido com: HTML5, CSS3 e JavaScript puro');
 });
@@ -402,7 +402,7 @@ window.addEventListener('error', (event) => {
 
 // Mensagem no console
 console.log(
-    '%cLanding Page Marina Silva',
+    '%cLanding Page Agnaldo Korb',
     'color: #6366f1; font-size: 20px; font-weight: bold;'
 );
 console.log(
